@@ -1,0 +1,3 @@
+nama = farhan prayoga
+divisi = programming
+sub divisi = machine learning
